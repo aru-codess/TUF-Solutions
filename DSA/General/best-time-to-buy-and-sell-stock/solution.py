@@ -11,4 +11,4 @@ class Solution:
             max_prof = max(max_prof, arr[i] - arr[min_till])
             i += 1
         
-        return 0 if max_prof == -1e9 else max_prof
+        return 0 if max_prof == -1e9 else max_prof 
