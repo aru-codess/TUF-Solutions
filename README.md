@@ -6,22 +6,23 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **6** | 0 | 6 | 0 | `2026-12-02` |
+| **7** | 0 | 7 | 0 | `2026-12-02` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (6)
+### DSA (7)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [186. 0 and 1 Knapsack](./DSA/Dynamic-Programming/0-and-1-knapsack) | [PY](./DSA/Dynamic-Programming/0-and-1-knapsack/solution.py) | ⚪ Unspecified | `Dynamic-Programming` | `2026-12-01` |
 | 0002 | [50. Best time to buy and sell stock](./DSA/General/best-time-to-buy-and-sell-stock) | [PY](./DSA/General/best-time-to-buy-and-sell-stock/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
-| 0003 | [706. Intersection of two sorted arrays](./DSA/Arrays/intersection-of-two-sorted-arrays) | [PY](./DSA/Arrays/intersection-of-two-sorted-arrays/solution.py) | ⚪ Unspecified | `Arrays` | `2026-11-30` |
-| 0004 | [187. Minimum coins](./DSA/General/minimum-coins) | [PY](./DSA/General/minimum-coins/solution.py) | ⚪ Unspecified | `General` | `2026-12-01` |
-| 0005 | [86. Partition equal subset sum](./DSA/Recursion/partition-equal-subset-sum) | [PY](./DSA/Recursion/partition-equal-subset-sum/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
-| 0006 | [84. Subset sum equals to target](./DSA/Recursion/subset-sum-equals-to-target) | [PY](./DSA/Recursion/subset-sum-equals-to-target/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-01` |
+| 0003 | [17. Grid unique paths](./DSA/General/grid-unique-paths) | [PY](./DSA/General/grid-unique-paths/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
+| 0004 | [706. Intersection of two sorted arrays](./DSA/Arrays/intersection-of-two-sorted-arrays) | [PY](./DSA/Arrays/intersection-of-two-sorted-arrays/solution.py) | ⚪ Unspecified | `Arrays` | `2026-11-30` |
+| 0005 | [187. Minimum coins](./DSA/General/minimum-coins) | [PY](./DSA/General/minimum-coins/solution.py) | ⚪ Unspecified | `General` | `2026-12-01` |
+| 0006 | [86. Partition equal subset sum](./DSA/Recursion/partition-equal-subset-sum) | [PY](./DSA/Recursion/partition-equal-subset-sum/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
+| 0007 | [84. Subset sum equals to target](./DSA/Recursion/subset-sum-equals-to-target) | [PY](./DSA/Recursion/subset-sum-equals-to-target/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-01` |
 
 ---
 
