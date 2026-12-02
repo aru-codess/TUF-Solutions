@@ -5,14 +5,14 @@ class Solution:
 
         # Optimal -> Using Set, TC -> O(NLogN), SC -> O(N)
         st = set(nums)
-        count = ans = 0
+        count = ans = 1
         
         for it in st:
-            count = 0
+            count = 1
             if (it - 1) in st:
                 continue
 
-            while it in st:
+            while it + 1 in st:
                 it += 1
                 count += 1
             
