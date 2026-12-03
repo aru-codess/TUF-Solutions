@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **20** | 0 | 20 | 0 | `2026-12-03` |
+| **21** | 0 | 21 | 0 | `2026-12-03` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (20)
+### DSA (21)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -30,12 +30,13 @@
 | 0012 | [97. Longest Consecutive Sequence in an Array](./DSA/Arrays/longest-consecutive-sequence-in-an-array) | [PY](./DSA/Arrays/longest-consecutive-sequence-in-an-array/solution.py) | ⚪ Unspecified | `Arrays` | `2026-12-02` |
 | 0013 | [114. Maximum sum of non adjacent elements](./DSA/General/maximum-sum-of-non-adjacent-elements) | [PY](./DSA/General/maximum-sum-of-non-adjacent-elements/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
 | 0014 | [187. Minimum coins](./DSA/General/minimum-coins) | [PY](./DSA/General/minimum-coins/solution.py) | ⚪ Unspecified | `General` | `2026-12-01` |
-| 0015 | [248. Move Zeros to End](./DSA/General/move-zeros-to-end) | [PY](./DSA/General/move-zeros-to-end/solution.py) | ⚪ Unspecified | `General` | `2026-12-03` |
-| 0016 | [125. Ninja's training](./DSA/General/ninja's-training) | [PY](./DSA/General/ninja's-training/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
-| 0017 | [86. Partition equal subset sum](./DSA/Recursion/partition-equal-subset-sum) | [PY](./DSA/Recursion/partition-equal-subset-sum/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
-| 0018 | [375. Rearrange array elements by sign](./DSA/Arrays/rearrange-array-elements-by-sign) | [PY](./DSA/Arrays/rearrange-array-elements-by-sign/solution.py) | ⚪ Unspecified | `Arrays` | `2026-12-03` |
-| 0019 | [84. Subset sum equals to target](./DSA/Recursion/subset-sum-equals-to-target) | [PY](./DSA/Recursion/subset-sum-equals-to-target/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-01` |
-| 0020 | [257. Unique paths II](./DSA/General/unique-paths-ii) | [PY](./DSA/General/unique-paths-ii/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
+| 0015 | [286. Minimum Falling Path Sum](./DSA/Trees/minimum-falling-path-sum) | [PY](./DSA/Trees/minimum-falling-path-sum/solution.py) | ⚪ Unspecified | `Trees` | `2026-12-03` |
+| 0016 | [248. Move Zeros to End](./DSA/General/move-zeros-to-end) | [PY](./DSA/General/move-zeros-to-end/solution.py) | ⚪ Unspecified | `General` | `2026-12-03` |
+| 0017 | [125. Ninja's training](./DSA/General/ninja's-training) | [PY](./DSA/General/ninja's-training/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
+| 0018 | [86. Partition equal subset sum](./DSA/Recursion/partition-equal-subset-sum) | [PY](./DSA/Recursion/partition-equal-subset-sum/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
+| 0019 | [375. Rearrange array elements by sign](./DSA/Arrays/rearrange-array-elements-by-sign) | [PY](./DSA/Arrays/rearrange-array-elements-by-sign/solution.py) | ⚪ Unspecified | `Arrays` | `2026-12-03` |
+| 0020 | [84. Subset sum equals to target](./DSA/Recursion/subset-sum-equals-to-target) | [PY](./DSA/Recursion/subset-sum-equals-to-target/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-01` |
+| 0021 | [257. Unique paths II](./DSA/General/unique-paths-ii) | [PY](./DSA/General/unique-paths-ii/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
 
 ---
 
