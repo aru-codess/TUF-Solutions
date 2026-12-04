@@ -18,12 +18,16 @@ class Solution:
             return dp[idx][target]
 
         # return solve(n - 1, target, dp)
+
         def solve_tabu(arr, target):
             n = len(arr)
             dp = [[False] * (target + 1) for _ in range(n)]
 
             for i in range(n): dp[i][0] = True
-            if arr[0] <= target: dp[0][arr[0]] = True
+            if arr[0] <= target: 
+                for j in range(target+1):
+                    if arr[0] == j:
+                        dp[0][j] = True
 
             for i in range(1, n):
                 for j in range(1, target+1):
