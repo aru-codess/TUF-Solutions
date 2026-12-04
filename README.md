@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **24** | 0 | 24 | 0 | `2026-12-04` |
+| **25** | 0 | 25 | 0 | `2026-12-04` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (24)
+### DSA (25)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -35,11 +35,12 @@
 | 0017 | [286. Minimum Falling Path Sum](./DSA/Trees/minimum-falling-path-sum) | [PY](./DSA/Trees/minimum-falling-path-sum/solution.py) | ⚪ Unspecified | `Trees` | `2026-12-03` |
 | 0018 | [248. Move Zeros to End](./DSA/General/move-zeros-to-end) | [PY](./DSA/General/move-zeros-to-end/solution.py) | ⚪ Unspecified | `General` | `2026-12-03` |
 | 0019 | [125. Ninja's training](./DSA/General/ninja's-training) | [PY](./DSA/General/ninja's-training/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
-| 0020 | [86. Partition equal subset sum](./DSA/Recursion/partition-equal-subset-sum) | [PY](./DSA/Recursion/partition-equal-subset-sum/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
-| 0021 | [375. Rearrange array elements by sign](./DSA/Arrays/rearrange-array-elements-by-sign) | [PY](./DSA/Arrays/rearrange-array-elements-by-sign/solution.py) | ⚪ Unspecified | `Arrays` | `2026-12-03` |
-| 0022 | [84. Subset sum equals to target](./DSA/Recursion/subset-sum-equals-to-target) | [PY](./DSA/Recursion/subset-sum-equals-to-target/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-04` |
-| 0023 | [249. Triangle](./DSA/General/triangle) | [PY](./DSA/General/triangle/solution.py) | ⚪ Unspecified | `General` | `2026-12-04` |
-| 0024 | [257. Unique paths II](./DSA/General/unique-paths-ii) | [PY](./DSA/General/unique-paths-ii/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
+| 0020 | [330. Partition a set into two subsets with minimum absolute sum difference](./DSA/Recursion/partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference) | [PY](./DSA/Recursion/partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-04` |
+| 0021 | [86. Partition equal subset sum](./DSA/Recursion/partition-equal-subset-sum) | [PY](./DSA/Recursion/partition-equal-subset-sum/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
+| 0022 | [375. Rearrange array elements by sign](./DSA/Arrays/rearrange-array-elements-by-sign) | [PY](./DSA/Arrays/rearrange-array-elements-by-sign/solution.py) | ⚪ Unspecified | `Arrays` | `2026-12-03` |
+| 0023 | [84. Subset sum equals to target](./DSA/Recursion/subset-sum-equals-to-target) | [PY](./DSA/Recursion/subset-sum-equals-to-target/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-04` |
+| 0024 | [249. Triangle](./DSA/General/triangle) | [PY](./DSA/General/triangle/solution.py) | ⚪ Unspecified | `General` | `2026-12-04` |
+| 0025 | [257. Unique paths II](./DSA/General/unique-paths-ii) | [PY](./DSA/General/unique-paths-ii/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
 
 ---
 
