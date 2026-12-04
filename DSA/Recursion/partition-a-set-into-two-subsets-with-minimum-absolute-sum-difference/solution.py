@@ -23,11 +23,11 @@ class Solution:
 
         totSum = sum(arr)
 
-        ans = solve_tabu_dp_14(arr, totSum)
+        ans = solve_tabu_dp_14(arr, totSum//2)
 
         mini = 1e9
 
-        for s1 in range(totSum):
+        for s1 in range(totSum//2 + 1):
             if ans[s1] == True:
                 s2 = totSum - s1
                 mini = min(mini, abs(s1 - s2))
