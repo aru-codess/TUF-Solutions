@@ -16,8 +16,11 @@ class Solution:
                 stack.pop()
 
                 if not stack:
-                    res += s[start+1:i]
-                    start = i + 1
+                    start += 1
+                    while start < i:
+                        res += s[start]
+                        start += 1
+                    start += 1
             i += 1
 
         return res
