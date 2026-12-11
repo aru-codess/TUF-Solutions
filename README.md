@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **28** | 0 | 28 | 0 | `2026-12-11` |
+| **29** | 0 | 29 | 0 | `2026-12-11` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (28)
+### DSA (29)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -39,11 +39,12 @@
 | 0021 | [330. Partition a set into two subsets with minimum absolute sum difference](./DSA/Recursion/partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference) | [PY](./DSA/Recursion/partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-04` |
 | 0022 | [86. Partition equal subset sum](./DSA/Recursion/partition-equal-subset-sum) | [PY](./DSA/Recursion/partition-equal-subset-sum/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
 | 0023 | [375. Rearrange array elements by sign](./DSA/Arrays/rearrange-array-elements-by-sign) | [PY](./DSA/Arrays/rearrange-array-elements-by-sign/solution.py) | ⚪ Unspecified | `Arrays` | `2026-12-03` |
-| 0024 | [87. Roman to Integer](./DSA/General/roman-to-integer) | [PY](./DSA/General/roman-to-integer/solution.py) | ⚪ Unspecified | `General` | `2026-12-11` |
-| 0025 | [49. String to Integer (atoi)](./DSA/Strings/string-to-integer-atoi) | [PY](./DSA/Strings/string-to-integer-atoi/solution.py) | ⚪ Unspecified | `Strings` | `2026-12-11` |
-| 0026 | [84. Subset sum equals to target](./DSA/Recursion/subset-sum-equals-to-target) | [PY](./DSA/Recursion/subset-sum-equals-to-target/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-04` |
-| 0027 | [249. Triangle](./DSA/General/triangle) | [PY](./DSA/General/triangle/solution.py) | ⚪ Unspecified | `General` | `2026-12-04` |
-| 0028 | [257. Unique paths II](./DSA/General/unique-paths-ii) | [PY](./DSA/General/unique-paths-ii/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
+| 0024 | [420. Remove Outermost Parentheses](./DSA/Recursion/remove-outermost-parentheses) | [PY](./DSA/Recursion/remove-outermost-parentheses/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-11` |
+| 0025 | [87. Roman to Integer](./DSA/General/roman-to-integer) | [PY](./DSA/General/roman-to-integer/solution.py) | ⚪ Unspecified | `General` | `2026-12-11` |
+| 0026 | [49. String to Integer (atoi)](./DSA/Strings/string-to-integer-atoi) | [PY](./DSA/Strings/string-to-integer-atoi/solution.py) | ⚪ Unspecified | `Strings` | `2026-12-11` |
+| 0027 | [84. Subset sum equals to target](./DSA/Recursion/subset-sum-equals-to-target) | [PY](./DSA/Recursion/subset-sum-equals-to-target/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-04` |
+| 0028 | [249. Triangle](./DSA/General/triangle) | [PY](./DSA/General/triangle/solution.py) | ⚪ Unspecified | `General` | `2026-12-04` |
+| 0029 | [257. Unique paths II](./DSA/General/unique-paths-ii) | [PY](./DSA/General/unique-paths-ii/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
 
 ---
 
