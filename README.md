@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **25** | 0 | 25 | 0 | `2026-12-04` |
+| **26** | 0 | 26 | 0 | `2026-12-11` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (25)
+### DSA (26)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -38,9 +38,10 @@
 | 0020 | [330. Partition a set into two subsets with minimum absolute sum difference](./DSA/Recursion/partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference) | [PY](./DSA/Recursion/partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-04` |
 | 0021 | [86. Partition equal subset sum](./DSA/Recursion/partition-equal-subset-sum) | [PY](./DSA/Recursion/partition-equal-subset-sum/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
 | 0022 | [375. Rearrange array elements by sign](./DSA/Arrays/rearrange-array-elements-by-sign) | [PY](./DSA/Arrays/rearrange-array-elements-by-sign/solution.py) | ⚪ Unspecified | `Arrays` | `2026-12-03` |
-| 0023 | [84. Subset sum equals to target](./DSA/Recursion/subset-sum-equals-to-target) | [PY](./DSA/Recursion/subset-sum-equals-to-target/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-04` |
-| 0024 | [249. Triangle](./DSA/General/triangle) | [PY](./DSA/General/triangle/solution.py) | ⚪ Unspecified | `General` | `2026-12-04` |
-| 0025 | [257. Unique paths II](./DSA/General/unique-paths-ii) | [PY](./DSA/General/unique-paths-ii/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
+| 0023 | [87. Roman to Integer](./DSA/General/roman-to-integer) | [PY](./DSA/General/roman-to-integer/solution.py) | ⚪ Unspecified | `General` | `2026-12-11` |
+| 0024 | [84. Subset sum equals to target](./DSA/Recursion/subset-sum-equals-to-target) | [PY](./DSA/Recursion/subset-sum-equals-to-target/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-04` |
+| 0025 | [249. Triangle](./DSA/General/triangle) | [PY](./DSA/General/triangle/solution.py) | ⚪ Unspecified | `General` | `2026-12-04` |
+| 0026 | [257. Unique paths II](./DSA/General/unique-paths-ii) | [PY](./DSA/General/unique-paths-ii/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
 
 ---
 
