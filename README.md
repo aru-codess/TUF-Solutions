@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **27** | 0 | 27 | 0 | `2026-12-11` |
+| **28** | 0 | 28 | 0 | `2026-12-11` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (27)
+### DSA (28)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -30,19 +30,20 @@
 | 0012 | [832. Left Rotate Array by One](./DSA/Arrays/left-rotate-array-by-one) | [PY](./DSA/Arrays/left-rotate-array-by-one/solution.py) | ⚪ Unspecified | `Arrays` | `2026-12-03` |
 | 0013 | [97. Longest Consecutive Sequence in an Array](./DSA/Arrays/longest-consecutive-sequence-in-an-array) | [PY](./DSA/Arrays/longest-consecutive-sequence-in-an-array/solution.py) | ⚪ Unspecified | `Arrays` | `2026-12-02` |
 | 0014 | [18. Maximum Depth in BT](./DSA/Trees/maximum-depth-in-bt) | [PY](./DSA/Trees/maximum-depth-in-bt/solution.py) | ⚪ Unspecified | `Trees` | `2026-12-03` |
-| 0015 | [114. Maximum sum of non adjacent elements](./DSA/General/maximum-sum-of-non-adjacent-elements) | [PY](./DSA/General/maximum-sum-of-non-adjacent-elements/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
-| 0016 | [187. Minimum coins](./DSA/General/minimum-coins) | [PY](./DSA/General/minimum-coins/solution.py) | ⚪ Unspecified | `General` | `2026-12-01` |
-| 0017 | [286. Minimum Falling Path Sum](./DSA/Trees/minimum-falling-path-sum) | [PY](./DSA/Trees/minimum-falling-path-sum/solution.py) | ⚪ Unspecified | `Trees` | `2026-12-03` |
-| 0018 | [248. Move Zeros to End](./DSA/General/move-zeros-to-end) | [PY](./DSA/General/move-zeros-to-end/solution.py) | ⚪ Unspecified | `General` | `2026-12-03` |
-| 0019 | [125. Ninja's training](./DSA/General/ninja's-training) | [PY](./DSA/General/ninja's-training/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
-| 0020 | [330. Partition a set into two subsets with minimum absolute sum difference](./DSA/Recursion/partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference) | [PY](./DSA/Recursion/partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-04` |
-| 0021 | [86. Partition equal subset sum](./DSA/Recursion/partition-equal-subset-sum) | [PY](./DSA/Recursion/partition-equal-subset-sum/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
-| 0022 | [375. Rearrange array elements by sign](./DSA/Arrays/rearrange-array-elements-by-sign) | [PY](./DSA/Arrays/rearrange-array-elements-by-sign/solution.py) | ⚪ Unspecified | `Arrays` | `2026-12-03` |
-| 0023 | [87. Roman to Integer](./DSA/General/roman-to-integer) | [PY](./DSA/General/roman-to-integer/solution.py) | ⚪ Unspecified | `General` | `2026-12-11` |
-| 0024 | [49. String to Integer (atoi)](./DSA/Strings/string-to-integer-atoi) | [PY](./DSA/Strings/string-to-integer-atoi/solution.py) | ⚪ Unspecified | `Strings` | `2026-12-11` |
-| 0025 | [84. Subset sum equals to target](./DSA/Recursion/subset-sum-equals-to-target) | [PY](./DSA/Recursion/subset-sum-equals-to-target/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-04` |
-| 0026 | [249. Triangle](./DSA/General/triangle) | [PY](./DSA/General/triangle/solution.py) | ⚪ Unspecified | `General` | `2026-12-04` |
-| 0027 | [257. Unique paths II](./DSA/General/unique-paths-ii) | [PY](./DSA/General/unique-paths-ii/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
+| 0015 | [392. Maximum Nesting Depth of the Parentheses](./DSA/Recursion/maximum-nesting-depth-of-the-parentheses) | [PY](./DSA/Recursion/maximum-nesting-depth-of-the-parentheses/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-11` |
+| 0016 | [114. Maximum sum of non adjacent elements](./DSA/General/maximum-sum-of-non-adjacent-elements) | [PY](./DSA/General/maximum-sum-of-non-adjacent-elements/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
+| 0017 | [187. Minimum coins](./DSA/General/minimum-coins) | [PY](./DSA/General/minimum-coins/solution.py) | ⚪ Unspecified | `General` | `2026-12-01` |
+| 0018 | [286. Minimum Falling Path Sum](./DSA/Trees/minimum-falling-path-sum) | [PY](./DSA/Trees/minimum-falling-path-sum/solution.py) | ⚪ Unspecified | `Trees` | `2026-12-03` |
+| 0019 | [248. Move Zeros to End](./DSA/General/move-zeros-to-end) | [PY](./DSA/General/move-zeros-to-end/solution.py) | ⚪ Unspecified | `General` | `2026-12-03` |
+| 0020 | [125. Ninja's training](./DSA/General/ninja's-training) | [PY](./DSA/General/ninja's-training/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
+| 0021 | [330. Partition a set into two subsets with minimum absolute sum difference](./DSA/Recursion/partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference) | [PY](./DSA/Recursion/partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-04` |
+| 0022 | [86. Partition equal subset sum](./DSA/Recursion/partition-equal-subset-sum) | [PY](./DSA/Recursion/partition-equal-subset-sum/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
+| 0023 | [375. Rearrange array elements by sign](./DSA/Arrays/rearrange-array-elements-by-sign) | [PY](./DSA/Arrays/rearrange-array-elements-by-sign/solution.py) | ⚪ Unspecified | `Arrays` | `2026-12-03` |
+| 0024 | [87. Roman to Integer](./DSA/General/roman-to-integer) | [PY](./DSA/General/roman-to-integer/solution.py) | ⚪ Unspecified | `General` | `2026-12-11` |
+| 0025 | [49. String to Integer (atoi)](./DSA/Strings/string-to-integer-atoi) | [PY](./DSA/Strings/string-to-integer-atoi/solution.py) | ⚪ Unspecified | `Strings` | `2026-12-11` |
+| 0026 | [84. Subset sum equals to target](./DSA/Recursion/subset-sum-equals-to-target) | [PY](./DSA/Recursion/subset-sum-equals-to-target/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-04` |
+| 0027 | [249. Triangle](./DSA/General/triangle) | [PY](./DSA/General/triangle/solution.py) | ⚪ Unspecified | `General` | `2026-12-04` |
+| 0028 | [257. Unique paths II](./DSA/General/unique-paths-ii) | [PY](./DSA/General/unique-paths-ii/solution.py) | ⚪ Unspecified | `General` | `2026-12-02` |
 
 ---
 
